@@ -1,0 +1,20 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Database and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Node
+node_modules/
+dist/
+
+# Editor
+.vscode/
+backend/roster_generator_backup.py
