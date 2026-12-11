@@ -203,7 +203,14 @@ These features can be considered for future improvements.
 - Backup resource recommendations.
 - Enhanced calendar management.
 - Deployment to a cloud platform.
+## Live Deployment
 
+- Frontend: https://smart-roster-frontend.vercel.app
+- Backend: https://smart-roster-management-system-uv9a.onrender.com
+
+## GitHub Repository
+
+https://github.com/arya1606/Smart-Roster-Management-System
 ## Conclusion
 
 The Smart Roster Management System provides a centralized approach to employee scheduling, assignment management, and staffing coverage monitoring.
